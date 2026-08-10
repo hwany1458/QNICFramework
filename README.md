@@ -18,8 +18,8 @@
 
 **Authors:** Yong-Hwan Lee¹, Wan-Bum Lee¹  
 **Affiliation:** ¹Department of Game Content, Wonkwang University, South Korea  
-**Journal:** Applied Sciences (MDPI), 2025  
-**Status:** Under Review
+**Journal:** Applied Sciences, 2026  
+**Status:** published
 
 **Abstract:**  
 This work presents Q-DIC, a novel compression framework that synergistically combines Grover's quantum search algorithm, Variational Quantum Eigensolver (VQE), and DNA-based molecular storage to achieve enhanced compression ratios while maintaining high image fidelity. Through comprehensive simulation validation, we demonstrate compression ratios of 8.7–10.8× with SSIM > 0.92 across medical, natural, and satellite imagery, representing a 78–98% improvement over classical DNA encoding methods. We provide both fault-tolerant and NISQ-compatible implementations, with the latter deployable on current IBM Quantum hardware (127+ qubits). This repository contains the complete production-ready implementation, experimental data, and reproducibility materials.
